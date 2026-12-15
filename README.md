@@ -70,6 +70,12 @@ Application of Machine Learning, AI and Data Mining methods, such as YOLOv8 mode
         ├── 1_eda.ipynb
         └── brain_tumor_detection_w_keras_yolo_v8.ipynb
 
+ Web App
+In this section, you can see the the detector GUI made with Streamlit.
+<img width="1659" height="814" alt="image" src="https://github.com/user-attachments/assets/611c77d5-230d-410f-8639-d2af0f792297" />
+
+
+
 # 5. Outro
 
 - To uninstall all dependencies, run the following command:
