@@ -23,7 +23,7 @@ Application of Machine Learning, AI and Data Mining methods, such as YOLOv8 mode
 
 1. Clone the repository
 
-       git clone https://github.com/juliorodrigues07/tumour_detection.git
+       git clone https://github.com/mouadlakrim26-commits/brain-tumour-detection-yolov8.git
 
 2. Enter the repository's directory
 
